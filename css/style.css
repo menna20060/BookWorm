@@ -1,0 +1,1516 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color:white;
+  background-color: black;
+  perspective: 7000px;
+}
+
+header{
+}
+
+.nav-1{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    /* align-items: flex-start; */
+    padding: 5px 0px;
+    border-bottom: 1px solid whitesmoke;
+}
+
+.left-side{
+    display: flex;
+    flex-flow: row wrap;
+    /* justify-content: flex-start; */
+    /* align-items: flex-start; */
+}
+
+.right-side{
+    display: flex;
+    flex-flow: row wrap;
+    /* justify-content: flex-end; */
+    /* align-items: flex-start; */
+}
+
+.left-side div{
+    margin: 0 5px;
+    /* padding: 0 15px; */
+    /* width: 80px;
+    height: 20px; */
+    /* position: relative; */
+    display: flex;
+    flex-flow: row wrap;
+    /* justify-content: space-around; */
+    /* align-items: flex-start; */
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.right-side i , .right-side p , .left-side i, .left-side p{
+    padding: 3px 0;
+}
+
+.right-side div{
+    margin: 0 5px;
+    /* padding-top: 5px; */
+    /* width: 110px;
+    height: 20px; */
+    /* position: relative; */
+    display: flex;
+    flex-flow: row wrap;
+    /* justify-content: space-around; */
+    /* align-items: flex-start; */
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+:-webkit-any(.left-side, .right-side) div:hover{
+    color: dimgray;
+}
+
+.right-side div i{
+    transition: 0.5s;
+    padding-top: 6px;
+}
+
+.right-side div i:hover{
+    transform: rotateY(180deg);
+}
+
+.line-nav1, .line2-nav1, .line-nav2,.line2-nav2{
+    width: 4px;
+    height: 25px;
+    /* background-color: rgb(141, 201, 21); */
+    position: relative;
+    transition: 0.5s;
+}
+
+.line-nav1, .line2-nav1{
+    top: 2px;
+}
+
+.line-nav1::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(144, 7, 7);
+    width: 100%;
+    height: 0;
+    bottom: 0;
+    visibility: hidden;
+    /* opacity: 0;  */
+    transition: 0.5s;
+    /* z-index: 2; */
+}
+
+.line2-nav1::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(144, 7, 7);
+    width: 100%;
+    height: 0;
+    top: 0;
+    visibility: hidden;
+    /* opacity: 0;  */
+    transition: 0.5s;
+    /* z-index: 2; */
+}
+
+.left-side-element:hover .line-nav1::after{
+    visibility: visible;
+    /* opacity: 1; */
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    /* z-index: 2;    */
+}
+
+.left-side-element:hover .line2-nav1::after{
+    visibility: visible;
+    /* opacity: 1; */
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    /* z-index: 2;    */
+}
+
+.right-side-element:hover .line-nav1::after{
+    visibility: visible;
+    /* opacity: 1; */
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    /* z-index: 2;    */
+}
+
+.right-side-element:hover .line2-nav1::after{
+    visibility: visible;
+    /* opacity: 1; */
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    /* z-index: 2;    */
+}
+
+.line-nav2,.line2-nav2{
+    height: 45px;
+    top: -6px;
+}
+
+.nav-2{
+    padding: 15px 0;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    font-size: 18px;
+    border-bottom: 1px solid white;
+    list-style: none;
+    height: 80px;
+}
+
+.logo{
+    display: flex;
+    flex-flow: row wrap;
+    font-size: 32px;
+    color: rgb(144, 7, 7);
+    font-weight: 600;
+}
+.logo span{
+    color: oldlace;
+}
+
+.center-nav{
+    display: flex;
+    flex-flow: row wrap;
+    margin: 0 20px;
+    transition: 0.5s;
+}
+
+.right-nav{
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.right-nav i{
+    padding: 0 5px;
+    transition: 0.5s;
+    cursor: pointer;
+    margin: 0 5px;
+    /* background-color: aqua; */
+}
+.logo div{
+    display: flex;
+    flex-flow: row wrap;
+    transition: 0.5s;
+    cursor: pointer;
+    margin: 0 25px;
+    padding: 0 20px;
+}
+
+.center-nav-element{
+    display: flex;
+    flex-flow: row wrap;
+    cursor: pointer;
+    margin: 0 20px;
+    position: relative;
+    /* padding: 10px 20px; */
+    transition: o.5s;
+    /* width: 110px; */
+    height: 50px;
+}
+
+.center-nav-element p{
+    text-align: center;
+    padding: 3px 14px;
+    margin: 0px auto;
+}
+
+.line-nav2::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(144, 7, 7);
+    width: 100%;
+    height: 0;
+    bottom: 0;
+    visibility: hidden;
+    transition: 0.5s;
+}
+
+.line2-nav2::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(144, 7, 7);
+    width: 100%;
+    height: 0;
+    top: 0;
+    visibility: hidden;
+    transition: 0.5s;
+}
+
+.center-nav-element:hover .line-nav2::after{
+    visibility: visible;
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+}
+
+.center-nav-element:hover .line2-nav2::after{
+    visibility: visible;
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+}
+
+.center-nav-element::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(144, 7, 7);
+    height: 4px;
+    width: 0;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+}
+
+.center-nav-element::before{
+    content: "";
+    position: absolute;
+    background-color:rgb(144, 7, 7);
+    height: 4px;
+    width: 0;
+    bottom: 0;
+    right: 0;
+    transition: 0.5s;
+}
+
+.center-nav-element:hover::after{
+    width: 100%;
+}
+
+.center-nav-element:hover::before{
+    width: 100%;
+}
+
+.center-nav-element:hover {
+    color: dimgray;
+    transition: 0.5s;
+}
+
+.right-nav div:hover{
+    color: dimgray;
+    transition: 0.5s;
+}
+
+:-webkit-any(.center-nav, .right-nav) div{
+    padding: 10px 0;
+}
+
+.window{
+    border: 3px solid oldlace;
+    width: 280px;
+    height: 170px;
+    border-radius: 20px;
+    position: absolute;
+    top: 108px;
+    left: 860px;
+    /* padding: 14px 16px; */
+    display: grid;
+    grid-template-columns: 57% 43%;
+    background-color: black;
+    transform: scale(0, 0);
+    transition: 0.8s;
+    z-index: 3;
+}
+
+.pages-list, .blog-list{
+    font-size: 16px;
+    margin: -7px 14px;
+}
+
+.line{
+    border-radius: 5px;
+    width: 40px;
+    height: 4px;
+    background-color: white;
+    margin: 5px 0;
+}
+
+ul{
+    list-style: none;
+}
+
+.window ul li{
+    padding: 2px 0;
+    cursor: pointer;
+    transition: 0.5s;
+    width: fit-content;
+}
+
+.window-title{
+    color: white;
+}
+
+.window ul li:hover{
+    color: rgb(144, 7, 7);
+    transform: scale(1.1, 1);
+}
+
+.tap:hover .window{
+    transform: scale(1, 1);
+}
+
+.tap{
+    margin-top: -10px;
+}
+
+.sale{
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    padding: 7px 0;
+    color: black;
+    background-color: white;
+    transition: 0.5s;
+}
+
+.sale span{
+    color: rgb(183, 10, 10);
+    border-bottom: 3px solid rgb(183, 10, 10);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.right-nav span{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color:  red;
+    color:  black;
+    text-align: center;
+    position: relative;
+    top: -2px;
+    left: -28px;
+    z-index: -1;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.right-nav .cart:hover + span{
+    transform: translateY(-5px);
+}
+
+.sale p span:hover{
+    transform: scale(1.1, 1);
+    letter-spacing: 3px;
+}
+
+.main-parent{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/high-angle-books-stack-with-copy-space.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.main-content{
+    position: absolute;
+    width: 40%;
+    /* background-color: antiquewhite; */
+    text-align: center;
+    top: 32%;
+    left: 18%;
+    transform: translate(-32%, -18%);
+    padding: 16px 14px;
+}
+
+.main-content h2{
+    font-size: 54px;
+    font-weight: 600;
+    /* text-align: left; */
+    color: white;
+    padding: 10px 0;
+}
+
+.main-content p{
+    text-transform: capitalize;
+    color: lightgrey;
+    font-size: 19px;
+    padding: 15px 0;
+}
+
+.main-content button{
+    width: 170px;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: rgb(144, 7, 7);
+    border: none;
+    color:  white;
+    cursor: pointer;
+    transition: 0.5s;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.main-content button:hover{
+    background-color: white;
+    color: black;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+.parent{
+    margin-top: 200px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    overflow: hidden;
+}
+
+.category-item{
+    width: 32%;
+    height: fit-content;
+    text-align: center;
+    /* border-radius: 15px; */
+    /* background-color: aqua; */
+    overflow: hidden;
+}
+
+.category-img{
+    height: 650px;
+    background-image: url(../img/download\ \(12\).jpeg);
+    background-position:top;
+    background-size: cover;
+    /* border-radius: 15px; */
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.category-content{
+    overflow: hidden;
+    margin-top: 600px;
+    transition: 0.5s;
+}
+
+.category-title{
+    font-size: 32px;
+    color: white;
+    transition: 0.5s;
+}
+
+.category-buy{
+    padding: 5px 0;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.5s;
+    width: fit-content;
+    height: fit-content;
+    position: relative;
+    margin: 0px auto;
+    margin-top: 30px;
+}
+
+.category-content p{
+    z-index: -1;
+    transition: 0.5s;
+}
+
+.category-img:hover{
+    overflow: hidden;
+    transform: scale(1.03, 1.03);
+}
+
+.category-img:hover .category-content{
+    transform: translateY(-100px);
+}
+
+.category-buy:hover{
+    transform: scale(1.1, 1);
+    letter-spacing: 2px;
+}
+
+.category-buy::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: red;
+    opacity: 1;
+    border-radius: 5px;
+    transition: 0.2;
+}
+
+.category2{
+    background-image: url(../img/Nakba_\ Palestine\,\ 1948\,\ and\ the\ Claims\ of\ Memory.jpeg);
+}
+
+.category3{
+    background-image: url(../img/download\ \(13\).jpeg);
+}
+
+.trending-container{
+    position: relative;
+}
+
+.trending-parent{
+    margin-top: 200px;
+    height: 718px;
+    /* background-color: blueviolet; */
+}
+
+.trending-info{
+    /* grid-column: 1/5; */
+    height: 70px;
+    padding: 15px 0;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* background-color: aqua; */
+    border-bottom: 3px solid grey;
+}
+
+.trending-info h2{
+    color: white;
+    font-size: 28px;
+}
+
+.trending-info ul {
+    /* background-color: brown; */
+    padding-top: 8px;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-column-gap: 20px;
+}
+
+.trending-info ul li{
+    /* background-color: blue; */
+    cursor: pointer;
+    text-align: center;
+    font-size: 17px;
+}
+
+.lineee{
+    height: 3px;
+    width: 80px;
+    border-radius: 4px;
+    margin-left: 72.6%;
+    margin-top: -6px;
+    background-color: rgb(144, 7, 7);
+}
+
+.novels{
+    color: red;
+}
+
+.trending-books{
+    margin-top: 50px;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(4, 24%);
+    grid-column-gap: 1.33%;
+}
+
+.trending-item{
+    transform-style: preserve-3d;
+    /* background-color: aquamarine; */
+}
+
+.trending-imgs{
+    position: relative;
+    transform-style: preserve-3d;
+    height: 85%;
+    /* background-color: blue; */
+    text-align: center;
+    transition: 1s;
+}
+
+.trending-front{
+    position: absolute;
+    /* background-color: brown; */
+    background-image: url(../img/chamber-of-secrets-1.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    /* backface-visibility: hidden; */
+    transform: translateZ(-180px);
+    transition: 1s;
+}
+
+.trending-item:hover .trending-back{
+    /* transform: rotateY(180deg); */
+    /* transform: skewX(180deg); */
+    /* transform: matrix3d(1,0,0.00,0,0.00,1,0.00,0,0,0,1,0,0,0,0,1) ; */
+    /* backface-visibility: hidden; */
+    transform-origin: center;
+    transform: rotateY(0) scale(1);
+    transition: 1s;
+}
+
+.trending-back{
+    position: absolute;
+    transform-origin: center;
+    /* background-color: cadetblue; */
+    background-image: url(../img/chamber-of-secrets-2.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    /* transform: rotateY(180deg); */
+    /* transform: matrix3d(0,0,1.00,0,0.00,0.8,0.00,0,-1,0,0,0,0,0,-90,1); */
+    /* transform: rotateY(-90deg) scale(0.8); */
+    transform: rotateY(-90deg) scale(0.8);
+    /* z-index: 1; */
+    transition: 1s;
+}
+
+.trending-icons{
+    margin: auto;
+    position: absolute;
+    top: 83%;
+    left: 30%;
+    background-color: white;
+    color: black;
+    width: max-content;
+    height: max-content;
+    border-radius: 4px;
+    /* padding: 7px 0; */
+    font-size: 28px;
+    transition: 1s;
+    opacity: 0;
+    transform: translateZ(90px);
+    display: flex;
+    justify-content: center;
+}
+
+.trending-item:hover .trending-icons{
+    opacity: 0.9;
+    transition: 1s;
+}
+
+.trending-icons i{
+    /* margin: 12px 0; */
+    padding: 10px 0;
+    /* background-color: aquamarine; */
+    width: 41px;
+    height: 50px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.trending-icons i:hover{
+    background-color: black;
+    color: red;
+}
+
+.trending-pricing{
+    text-align: center;
+    padding: 5px 0;
+}
+
+.trending-pricing h2{
+    font-size: 18px;
+    padding: 5px 0;
+    transition: 0.5s;
+}
+
+.trending-pricing del{
+    padding-left: 20px;
+}
+
+.price{
+    color: white;
+}
+
+.price4{
+    margin-top: 25px;
+}
+
+.trending-item:hover .trending-pricing h2{
+    color: red;
+}
+
+.trending-front-2{
+    background-image: url(../img/half-blood-prince-1.jpeg);
+}
+
+.trending-back-2{
+    background-image: url(../img/half-blood-prince-2.jpeg);
+}
+
+.trending-front-3{
+    background-image: url(../img/prisoner-of-azkaban.jpeg);
+}
+
+.trending-back-3{
+    background-image: url(../img/prisoner-of-azkaban-2.jpeg);
+}
+
+.trending-front-4{
+    background-image: url(../img/goblet-of-fire-1\ \(3\).jpeg);
+}
+
+.trending-back-4{
+    background-image: url(../img/goblet-of-fire-2\ \(1\).jpeg);
+}
+
+.angle-left{
+    position: absolute;
+    font-size: 58px;
+    cursor: pointer;
+    top: 50%;
+    left: -40px;
+}
+
+.angle-right{
+    position: absolute;
+    font-size: 58px;
+    cursor: pointer;
+    top: 50%;
+    left: 101%;
+}
+
+.sec-2{
+    background-color: rgb(144, 7, 7);
+}
+
+.customer-parent{
+    width: 60%;
+    margin: 100px auto;
+    height: 350px;
+    color: black;
+    /* background-color: aqua; */
+    text-align: center;
+    padding: 40px 15px;
+    position: relative;
+}
+
+.customer-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.customer-info{
+    margin: auto;
+    /* background-color: aqua; */
+    width: 650px;
+    line-height: 30px;
+}
+
+.customer-info h2{
+    font-size: 30px;
+    /* padding: 10px 0; */
+}
+
+.customer-info p{
+    padding: 50px 0;
+    font-size: 18px;
+    color: lightgray;
+    text-transform: capitalize;
+}
+
+.customer-service{
+    margin: auto;
+    /* background-color: aqua; */
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.customer-img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    /* background-color: blue; */
+    background-image: url(../img/Download\ free\ image\ of\ Smiling\ adult\ smile\ man_\ about\ face\,\ person\,\ cross\,\ men\,\ and\ shirt\ 13383152.jpeg);
+    background-position: top;
+    background-size: cover;
+}
+
+.customer-img-info{
+    margin-left: 15px;
+    /* background-color: blueviolet; */
+    text-align: left;
+}
+
+.customer-img-info h2{
+    font-size: 20px;
+}
+
+.customer-img-info p{
+    color: lightgray;
+}
+
+.angle-left-customer{
+    position: absolute;
+    font-size: 58px;
+    cursor: pointer;
+    top: 42%;
+    right: 100%;
+    color: white;
+    transition: 0.5s;
+    /* background-color: aqua; */
+    /* width: fit-content;
+    height: fit-content; */
+}
+
+.angle-right-customer{
+    position: absolute;
+    font-size: 58px;
+    cursor: pointer;
+    top: 42%;
+    left: 100%;
+    color: white;
+    transition: 0.5s;
+    height: 45px;
+    /* width: fit-content;
+    height: fit-content; */
+}
+
+.angle-right-customer:hover{
+    color: black;
+}
+
+.angle-left-customer:hover{
+    color: black;
+}
+
+.like-parent{
+    margin-top: 100px;
+    height: 700px;
+    position: relative;
+    /* background-color: aqua; */
+    text-align: center;
+}
+
+.like-books{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-column-gap: 20px;
+    height: 600px;
+    /* background-color: aquamarine; */
+}
+
+.like-title{
+    font-size: 28px;
+    /* background-color: blueviolet; */
+    /* grid-column: 1/5; */
+    height: 100px;
+    /* padding: 20px 0; */
+}
+
+.like-item{
+    /* background-color: blue; */
+    height: 100%;
+    transition: 1s;
+    overflow: hidden;
+}
+
+.like-book-img{
+    position: relative;
+    height: 85%;
+    /* background-color: blueviolet; */
+}
+
+.like-book-front{
+    height: 100%;
+    /* background-color: brown; */
+    background-image: url(../img//deathly-hallows-1\ \(5\).jpeg);
+    background-position:center;
+    background-size:cover;
+    position: absolute;
+    width: 100%;
+    transition: 1s;
+}
+
+.like-book-back{
+    height: 100%;
+    /* background-color: cadetblue; */
+    background-image: url(../img/deathly-hallows-2\ \(1\).jpeg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    width: 100%;
+    transform: translateY(-100%);
+    transition: 1s;
+}
+
+.like-item:hover .like-book-back{
+    transform: translateY(0);
+}
+
+.like-book-icons{
+    margin: auto;
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -90%);
+    background-color: white;
+    color: black;
+    width: max-content;
+    height: max-content;
+    border-radius: 4px;
+    /* padding: 7px 0; */
+    font-size: 28px;
+    transition: 0.5s;
+    z-index: 3;
+    opacity: 0;
+    transition: 1s;
+    display: flex;
+    justify-content: center;
+}
+
+.like-item:hover .like-book-icons{
+    opacity: 0.9;
+    transition: 1s;
+}
+
+.like-book-icons i{
+    /* margin: 12px 0; */
+    padding: 10px 0;
+    /* background-color: aquamarine; */
+    width: 41px;
+    height: 50px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.first{
+    border-radius: 4px 0 0 4px;
+}
+
+.third{
+    border-radius: 0 4px 4px 0;
+}
+
+.like-book-icons i:hover{
+    background-color: black;
+    color: red;
+}
+
+.like-book-pricing{
+    text-align: center;
+    padding: 5px 0;
+}
+
+.like-book-pricing h2{
+    font-size: 18px;
+    padding: 5px 0;
+    transition: 0.5s;
+}
+
+.like-book-pricing del{
+    padding-left: 20px;
+}
+
+.price{
+    color: white;
+}
+
+.like-item:hover .like-book-pricing h2{
+    color: red;
+}
+
+.angle-left-like{
+    position: absolute;
+    font-size: 58px;
+    cursor: pointer;
+    top: 50%;
+    left: -40px;
+}
+
+.angle-right-like{
+    position: absolute;
+    font-size: 58px;
+    cursor: pointer;
+    top: 50%;
+    left: 101%;
+}
+
+.like-book-front-3{
+    background-image: url(../img/hobbit-1.jpeg);
+}
+
+.like-book-back-3{
+    background-image: url(../img/hobbit-2.jpeg);
+}
+
+.like-book-front-4{
+    background-image: url(../img/order-of-the-phonix-1.jpeg);
+}
+
+.like-book-back-4{
+    background-image: url(../img/order-of-the-phonix-2.jpeg);
+}
+
+.like-book-front-2{
+    background-image: url(../img/Harry\ Potter\ and\ the\ Philosophers\ Stone\ by\ JK\ Rowling_.jpeg);
+}
+
+.like-book-back-2{
+    background-image: url(../img/philosophers-stone-2.jpeg);
+}
+
+.sec-3{
+    background-color: rgb(144, 7, 7);
+}
+
+.news-parent{
+    margin-top: 100px;
+    color: white;
+    text-align: left;
+    height: 1020px;
+    /* background-color: aqua; */
+}
+
+.news-title{
+    /* background-color: aqua; */
+    text-shadow: 1px 1px 5px gray;
+    text-align: center;
+    font-size: 32px;
+    padding: 35px 0;
+}
+
+.news-item-books{
+    width: 100%;
+    height: 925px;
+    /* background-color: blueviolet; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 50px;
+}
+
+.news-item{
+    /* height: 100%; */
+    /* width: 30%; */
+    /* background-color: brown; */
+}
+
+.news-img{
+    height: 64%;
+    background-image: url(../img/A\ Man\ Called\ Ove.jpeg);
+    background-position: center;
+    background-size: cover;
+    transition: 0.5s;
+}
+
+.news-img-p{
+    display: block;
+    color: black;
+    padding: 20px 0;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+.news-img-title{
+    font-size: 22px;
+    transition: 0.5s;
+    padding: 10px 0;
+}
+
+.news-img-describtion{
+    padding: 10px 0;
+    color: black;
+    transition: 0.5s;
+}
+
+.news-item a{
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+.news-line{
+    width: 105px;
+    height: 2px;
+    background-color: black;
+    border-radius: 2px;
+}
+
+.news-link{
+    /* background-color: aquamarine; */
+    width: fit-content;
+    transition: 0.5s;
+}
+
+.news-link:hover{
+    transform: scale(1.1, 1);
+}
+
+.news-link:hover .news-item-a{
+    color: dimgray;
+}
+
+.news-img:hover{
+    transform: scale(1.03, 1.03);
+}
+
+.news-img:hover ~ h2{
+    color: dimgray;
+}
+
+.news-img:hover ~ p{
+    color: white;
+}
+
+.news-img-title:hover{
+    color: dimgray;
+}
+
+.news-img-title:hover +.news-img-describtion{
+    color: white;
+}
+
+.news-img-2{
+    background-image: url(../img/lord-of-the-rings-2.jpeg);
+}
+
+.news-img-3{
+    background-image: url(../img/33\ Must-Read\ Historical\ Novels\ \(by\ Women\)\ _\ Books\ and\ Bao.jpeg);
+}
+
+.sec-4{
+    background-color: white;
+}
+
+.benefit-parent{
+    height: 300px;
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-column-gap: 50px;
+    text-align: center;
+}
+
+.benefit-item{
+    /* background-color: blue; */
+    position: relative;
+}
+
+.benefit-content{
+    width: 100%;
+    position: absolute;
+    /* background-color: blueviolet; */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.benefit-content h2{
+    color: black;
+}
+
+.benefit-content p{
+    padding: 10px 0;
+    font-size: 18px;
+    color: dimgray;
+}
+
+.benefit-icon{
+    position: relative;
+    width: 35px;
+    height: 35px;
+    margin: 0 auto;
+    overflow: hidden;
+    /* background-color: brown; */
+    top: -10px;
+    transition: 0.2s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.benefit-icon i{
+    text-align: center;
+}
+
+.first-icon, .second-icon{
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    font-size: 28px;
+    /* top: -40px; */
+    left: -1px;
+    /* background-color: blue; */
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.first-icon{
+    color: rgb(144, 7, 7);
+}
+
+.second-icon{
+    color: black;
+    transform: translateY(10px);
+}
+
+.benefit-icon:hover .second-icon{
+    transform: translateY(-35px);
+}
+
+.footer-container{
+    width: 80%;
+    margin: auto;
+}
+
+.footer-parent{
+    height: 400px;
+    /* background-color: aqua; */
+}
+
+.up-content{
+    width: 100%;
+    height: 120px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: yellowgreen; */
+    border-bottom: 1px solid darkgray;
+}
+
+.subscribe-sec{
+    /* background-color: aquamarine; */
+}
+
+.subscribe-sec h2{
+    font-size: 24px;
+    margin-top: -8px;
+    color: rgb(144, 7, 7);
+}
+
+.subscribe-sec p{
+    color: dimgray;
+    /* padding: 5px 0; */
+    /* font-size: 17px; */
+}
+
+.email-sec{
+    /* background-color: blue; */
+}
+
+.email-sec input{
+    width: 400px;
+    padding: 10px 10px;
+    font-size: 18px;
+    border: none;
+}
+
+.email-sec button{
+    width: 100px;
+    /* margin: auto 0; */
+    padding: 8.5px 5px;
+    position: relative;
+    top: 1px;
+    text-align: center;
+    color: white;
+    background-color: rgb(144, 7, 7);
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-shadow: 1px 1px 1px dimgray;
+}
+
+.email-sec button:hover{
+    transform: scale(1.07, 1.07);
+    background-color: white;
+    color: black;
+}
+
+.links-sec{
+    /* background-color: blueviolet; */
+}
+
+.links-sec i{
+    width: 30px;
+    height: 30px;
+    font-size: 24px;
+    text-align:center;
+    /* margin: 10px 2px; */
+    /* background-color: blue; */
+    cursor: pointer;
+    color: dimgray;
+    transition: 0.5s;
+}
+
+.links-sec i:hover{
+    color: rgb(144, 7, 7);
+}
+
+.center-content{
+    /* background-color: brown; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 90px;
+    border-bottom: 1px solid dimgray;
+    color: white;
+}
+
+.center-content .footer-logo{
+    /* background-color: aquamarine; */
+}
+
+.list-sec{
+    /* background-color: cadetblue; */
+}
+
+.list-sec ul{
+    padding: 25px 0;
+}
+
+.list-sec ul li{
+    font-size: 17px;
+    margin: 8px 0;
+    color: dimgray;
+    cursor: pointer;
+    /* background-color: red; */
+    width: fit-content;
+    height: fit-content;
+    transition: 0.5s;
+    position: relative;
+    font-weight: 500;
+}
+
+.list-sec ul li:hover{
+    transform: scale(1.05, 1.05);
+    color: rgb(144, 7, 7);
+}
+
+.list-sec ul li::after{
+    content: "";
+    position: absolute;
+    border-radius: 10px;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: dimgray;
+    opacity: 0;
+    transition: 0.1s;
+}
+
+.list-sec ul li:hover::after{
+    width: 100%;
+    opacity: 0.9;
+}
+
+.down-content{
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+    width: 100%;
+    /* background-color: aqua; */
+}
+
+.down-content-p{
+    width: 100%;
+    /* height: 20%; */
+    /* background-color: blue; */
+}
+
+.colorlib{
+    color: red;
+    position: relative;
+    /* left: 20px; */
+    transition: 0.5s;
+    width: fit-content;
+    height: fit-content;
+    cursor: pointer;
+}
+
+.colorlib:hover{
+    transform: scaleX(1.1);
+    letter-spacing: 3px;
+}
+
+.colorlib::after{
+    content: "";
+    position: absolute;
+    border-radius: 5px;
+    width: 0;
+    height: 0.5px;
+    bottom: 0;
+    left: 0;
+    background-color: red;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.colorlib:hover::after{
+    width: 100%;
+    opacity: 0.9;
+    transition: 0.5s;
+}
+
+.love{
+    margin-top: -5px;
+    display: inline;
+    color: red;
+    font-size: 20px;
+    width: fit-content;
+    height: fit-content;
+    /* background-color: aqua; */
+    position: absolute;
+    animation-name: heart;
+    animation-duration: 2.5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes heart{
+    0%{
+        transform: scale(0, 0);
+        opacity: 0;
+    }
+
+    50%{
+        transform: scale(1.05, 1.05);
+        opacity: 1;
+    }
+
+    100%{
+        transform: scale(0,0);
+        opacity: 0;
+    }
+}
+
+.by{
+    padding: 0 5px;
+    margin-left: 20px;
+}
